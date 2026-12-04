@@ -1,0 +1,20 @@
+{
+  "name": "amazon_ion",
+  "package": "amazon-ion",
+  "version": "1.0.0",
+  "title": "مكتبة amazon_ion — مكتبة amazon للغة APL للغة APL",
+  "description": "مكتبة amazon للغة APL. كلمات عربية للغة APL تلف حزمة amazon.",
+  "entry": "amazon_ion_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "amazon-ion"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "amazon_ion"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-amazon_ion"
+}
